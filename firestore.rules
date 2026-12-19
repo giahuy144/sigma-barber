@@ -1,0 +1,2 @@
+// TODO (TV1): Viết Security Rules cho Firestore (thay thế test mode).
+// Quy ước: Vai trò Admin xác định qua collection admins/<uid>, không lưu role trong users.

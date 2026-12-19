@@ -1,0 +1,2 @@
+// TODO (TV1): Model Appointment (Firestore <-> Dart), chốt Ngày 1-2.
+// Trường: id, bookingCode, userId, customerName, customerPhone, barberId, barberName, items, totalPrice, totalDurationMinutes, date, timeSlot, endTime, slotIds, paymentOption, paidAmount, remainingAmount, transferNote, status (awaiting_payment | pending | confirmed | completed | cancelled | no_show), expiresAt, cancelReason, cancelledBy, refundAmount, refundStatus, revenueAmount, checkedInAt, createdAt, updatedAt.
